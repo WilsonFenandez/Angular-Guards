@@ -1,0 +1,17 @@
+<H1>Esto funciona</H1>
+<hr>
+
+<div *ngFor="let elemento of elementos">
+
+  {{ elemento.nombre }}
+
+</div>
+
+<input
+  type="text"
+  [(ngModel)]="nombre"
+  placeholder="Nombre">
+
+<button (click)="guardar()">
+  Guardar
+</button>
